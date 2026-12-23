@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS push_keys (id INTEGER PRIMARY KEY CHECK(id=1), private_jwk TEXT NOT NULL, public_key TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS scheduler_config (id INTEGER PRIMARY KEY CHECK(id=1), scheduler_key TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS registration_config (id INTEGER PRIMARY KEY CHECK(id=1), salt TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS registration_limits (bucket TEXT PRIMARY KEY, slot INTEGER NOT NULL, attempt_count INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS push_devices (endpoint TEXT PRIMARY KEY, device_hash TEXT NOT NULL, p256dh TEXT NOT NULL, auth TEXT NOT NULL, lang TEXT NOT NULL, zone TEXT NOT NULL, morning_hour INTEGER NOT NULL, night_hour INTEGER NOT NULL, enabled INTEGER NOT NULL DEFAULT 1, morning_day TEXT NOT NULL DEFAULT '', night_day TEXT NOT NULL DEFAULT '', test_at INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS push_devices_enabled ON push_devices(enabled);

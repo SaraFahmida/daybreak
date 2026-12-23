@@ -1,0 +1,511 @@
+{
+  "days": [
+    {
+      "id": "start",
+      "en": {
+        "morning": {
+          "title": "Begin before you feel ready",
+          "body": "Confidence often arrives after you start, not before. You do not need the whole plan to take the next step.",
+          "action": "Choose one task and spend just five minutes on it."
+        },
+        "night": {
+          "title": "Small steps counted today",
+          "body": "Even a small effort was real progress. You do not have to finish everything to deserve rest.",
+          "action": "Name one thing you moved forward, then let the rest wait."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "প্রস্তুত না লাগলেও শুরু করুন",
+          "body": "আত্মবিশ্বাস অনেক সময় শুরু করার পর আসে, আগে নয়। পরের পদক্ষেপ নিতে পুরো পরিকল্পনা জানা জরুরি নয়।",
+          "action": "একটি কাজ বেছে নিয়ে মাত্র পাঁচ মিনিট দিন।"
+        },
+        "night": {
+          "title": "ছোট পদক্ষেপও অগ্রগতি",
+          "body": "অল্প চেষ্টাও সত্যিকারের অগ্রগতি। বিশ্রামের যোগ্য হতে সব কাজ শেষ করতে হবে না।",
+          "action": "আজ একটি অগ্রগতির কথা লিখুন, বাকিটা আগামীকালের জন্য রাখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "準備が整う前に始めよう",
+          "body": "自信は始める前ではなく、始めた後についてくることがあります。すべての計画がなくても一歩は踏み出せます。",
+          "action": "一つの作業を選び、まず5分だけ取り組む。"
+        },
+        "night": {
+          "title": "小さな一歩も前進",
+          "body": "わずかな努力も本物の前進です。休むためにすべてを終える必要はありません。",
+          "action": "今日進んだことを一つ書き、残りは明日に置いておく。"
+        }
+      }
+    },
+    {
+      "id": "control",
+      "en": {
+        "morning": {
+          "title": "Return to what you can control",
+          "body": "The outcome may be uncertain, but your next choice is yours. Put your energy into the part you can influence.",
+          "action": "Write one thing you can control and act on it today."
+        },
+        "night": {
+          "title": "Put uncertainty down for tonight",
+          "body": "You have thought enough for now. Not every question needs an answer before sleep.",
+          "action": "Write down tomorrow's first step and close the list."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "যা নিয়ন্ত্রণে আছে সেদিকে ফিরুন",
+          "body": "ফলাফল অনিশ্চিত হতে পারে, কিন্তু পরের সিদ্ধান্ত আপনার হাতে। যে অংশে প্রভাব ফেলতে পারেন সেখানে শক্তি দিন।",
+          "action": "নিয়ন্ত্রণে থাকা একটি বিষয় লিখুন এবং আজই তাতে কাজ করুন।"
+        },
+        "night": {
+          "title": "আজ রাতের জন্য অনিশ্চয়তা ছেড়ে দিন",
+          "body": "আপাতত যথেষ্ট ভেবেছেন। ঘুমের আগে সব প্রশ্নের উত্তর দরকার নেই।",
+          "action": "আগামীকালের প্রথম পদক্ষেপ লিখে তালিকা বন্ধ করুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "自分で変えられることへ戻る",
+          "body": "結果は不確実でも、次の選択はあなたのものです。影響を与えられる部分に力を注ぎましょう。",
+          "action": "自分で決められることを一つ書き、今日行動する。"
+        },
+        "night": {
+          "title": "今夜は不確実さを手放す",
+          "body": "今は十分に考えました。眠る前にすべての答えを出さなくて大丈夫です。",
+          "action": "明日の最初の一歩を書いて、リストを閉じる。"
+        }
+      }
+    },
+    {
+      "id": "focus",
+      "en": {
+        "morning": {
+          "title": "Make less room for noise",
+          "body": "A busy day is not automatically a meaningful one. A single important task done with care can matter more than ten rushed ones.",
+          "action": "Turn off one distraction and give your priority twenty minutes."
+        },
+        "night": {
+          "title": "You are more than your output",
+          "body": "Productivity is something you do, not a measure of your worth. A quiet day still belongs in your life.",
+          "action": "Notice one thing you appreciated outside of work or study."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "অপ্রয়োজনীয় ব্যস্ততা কমান",
+          "body": "ব্যস্ত দিন মানেই অর্থপূর্ণ দিন নয়। মন দিয়ে করা একটি গুরুত্বপূর্ণ কাজ তাড়াহুড়ো করে করা দশটি কাজের চেয়ে বেশি মূল্যবান হতে পারে।",
+          "action": "একটি বাধা সরিয়ে গুরুত্বপূর্ণ কাজে বিশ মিনিট দিন।"
+        },
+        "night": {
+          "title": "আপনার মূল্য কাজের পরিমাণের চেয়ে বেশি",
+          "body": "কর্মক্ষমতা আপনার কাজের ধরন, আপনার মূল্য নয়। শান্ত দিনও আপনার জীবনের অংশ।",
+          "action": "কাজ বা পড়াশোনার বাইরের একটি ভালো লাগার বিষয় মনে করুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "雑音を少し減らす",
+          "body": "忙しい日が必ずしも意味のある日とは限りません。丁寧に行う一つの大切な仕事は、急いで行う十の作業より価値があることも。",
+          "action": "気を散らすものを一つ遠ざけ、優先事項に20分集中する。"
+        },
+        "night": {
+          "title": "成果だけがあなたではない",
+          "body": "生産性は行動であり、あなたの価値ではありません。静かな日も人生の一部です。",
+          "action": "仕事や勉強以外で嬉しかったことを一つ思い出す。"
+        }
+      }
+    },
+    {
+      "id": "confidence",
+      "en": {
+        "morning": {
+          "title": "Collect evidence of your ability",
+          "body": "You have handled difficult things before, even when you doubted yourself. Let your actions, not your fears, inform how you see yourself.",
+          "action": "Recall a challenge you overcame, and use one of the same skills today."
+        },
+        "night": {
+          "title": "Notice the courage, not just the result",
+          "body": "Something can be difficult and still be worth attempting. The fact that you tried matters even if the outcome is not settled.",
+          "action": "Write one moment today when you showed courage."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "নিজের সক্ষমতার প্রমাণ মনে করুন",
+          "body": "নিজেকে নিয়ে সন্দেহ থাকলেও আগে কঠিন কাজ সামলেছেন। ভয় নয়, আপনার কাজই আপনার সক্ষমতা দেখাক।",
+          "action": "একটি জয় করা চ্যালেঞ্জ মনে করুন এবং সেই দক্ষতার একটি আজ কাজে লাগান।"
+        },
+        "night": {
+          "title": "ফল নয়, সাহসটাও দেখুন",
+          "body": "কিছু কঠিন হলেও চেষ্টা করার মতো হতে পারে। ফল স্থির না হলেও আপনার চেষ্টা গুরুত্বপূর্ণ।",
+          "action": "আজকের একটি সাহসী মুহূর্ত লিখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "自分の力の証拠を集める",
+          "body": "自信がなくても、以前に難しいことを乗り越えた経験があるはずです。恐れではなく、行動から自分を見つめましょう。",
+          "action": "乗り越えた課題を一つ思い出し、そこで使った力を今日使う。"
+        },
+        "night": {
+          "title": "結果だけでなく勇気を見る",
+          "body": "難しくても挑戦する価値があることがあります。結果が決まらなくても、挑戦したことは大切です。",
+          "action": "今日、勇気を出した瞬間を一つ書く。"
+        }
+      }
+    },
+    {
+      "id": "setback",
+      "en": {
+        "morning": {
+          "title": "A setback is information, not identity",
+          "body": "An unsuccessful attempt tells you something about the approach. It does not tell you everything about who you are or what you can become.",
+          "action": "Identify one change you can make on the next attempt."
+        },
+        "night": {
+          "title": "Release the need to be flawless",
+          "body": "A mistake can be acknowledged without reliving it all night. Learn what you can and let kindness be part of accountability.",
+          "action": "Write one lesson, not a list of accusations against yourself."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "ব্যর্থতা তথ্য, পরিচয় নয়",
+          "body": "ব্যর্থ চেষ্টা পদ্ধতি সম্পর্কে কিছু শেখায়। এটি আপনার পরিচয় বা সম্ভাবনার সবকিছু নির্ধারণ করে না।",
+          "action": "পরের চেষ্টায় একটি পরিবর্তন কী হবে লিখুন।"
+        },
+        "night": {
+          "title": "নিখুঁত হওয়ার চাপ ছেড়ে দিন",
+          "body": "ভুল স্বীকার করতে সারারাত তা নিয়ে ভাবতে হবে না। শিক্ষা নিন এবং নিজের প্রতি সদয় থাকুন।",
+          "action": "নিজেকে দোষারোপ নয়, একটি শিক্ষা লিখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "失敗は情報であり、あなたの価値ではない",
+          "body": "うまくいかなかった試みは方法について教えてくれます。あなたが何者で、何になれるかを決めるものではありません。",
+          "action": "次の試みで変えられることを一つ見つける。"
+        },
+        "night": {
+          "title": "完璧である必要を手放す",
+          "body": "間違いは認められますが、夜通し思い返す必要はありません。学び、優しさも忘れずに。",
+          "action": "自分を責めるリストではなく、学びを一つ書く。"
+        }
+      }
+    },
+    {
+      "id": "rest",
+      "en": {
+        "morning": {
+          "title": "Rest is part of the plan",
+          "body": "You are not a machine that improves by running without stopping. Sustainable effort leaves room to recover.",
+          "action": "Schedule one short break before you feel completely drained."
+        },
+        "night": {
+          "title": "Let your body catch up",
+          "body": "You have been carrying today's demands. Rest is not a failed productive hour; it is a chance to replenish your energy.",
+          "action": "Put your screen away for a few minutes and take a quiet break."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "বিশ্রামও পরিকল্পনার অংশ",
+          "body": "আপনি এমন যন্ত্র নন যা থামা ছাড়াই ভালো চলে। টেকসই পরিশ্রমে বিশ্রামের জায়গা থাকে।",
+          "action": "পুরো ক্লান্ত হওয়ার আগে একটি ছোট বিরতির সময় রাখুন।"
+        },
+        "night": {
+          "title": "শরীরকে স্বস্তি দিন",
+          "body": "আজকের চাপ আপনি বহন করেছেন। বিশ্রাম নষ্ট হওয়া সময় নয়; এটি শক্তি ফিরিয়ে আনার সুযোগ।",
+          "action": "কয়েক মিনিট স্ক্রিন থেকে দূরে থেকে শান্তভাবে বিশ্রাম নিন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "休息も計画の一部",
+          "body": "止まらずに動けば成長する機械ではありません。持続可能な努力には回復の時間が必要です。",
+          "action": "疲れ切る前に短い休憩を一つ予定する。"
+        },
+        "night": {
+          "title": "体に追いつく時間を",
+          "body": "今日の負担を背負ってきました。休息は失敗した時間ではなく、エネルギーを回復する機会です。",
+          "action": "数分だけ画面を置き、静かに休む。"
+        }
+      }
+    },
+    {
+      "id": "comparison",
+      "en": {
+        "morning": {
+          "title": "Run your own race",
+          "body": "Someone else's visible success is only a small part of their story. Comparing your behind-the-scenes with their highlight reel is unfair to you.",
+          "action": "Compare today's effort with your own starting point, not someone else's finish line."
+        },
+        "night": {
+          "title": "Your timeline is yours",
+          "body": "You can celebrate other people without using their progress to judge your own life.",
+          "action": "Name one personal milestone that matters to you, however small."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "নিজের পথে এগিয়ে চলুন",
+          "body": "অন্যের দৃশ্যমান সাফল্য তার গল্পের সামান্য অংশ। নিজের অদেখা সংগ্রামের সঙ্গে তার সেরা মুহূর্ত তুলনা করা অন্যায়।",
+          "action": "অন্যের শেষরেখার সঙ্গে নয়, নিজের শুরুর সঙ্গে আজকের চেষ্টা তুলনা করুন।"
+        },
+        "night": {
+          "title": "আপনার সময়রেখা আপনারই",
+          "body": "অন্যের সাফল্যে আনন্দিত হতে পারেন, তার অগ্রগতি দিয়ে নিজের জীবন বিচার না করেও।",
+          "action": "আপনার কাছে গুরুত্বপূর্ণ একটি ব্যক্তিগত মাইলফলক মনে করুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "自分のペースで進む",
+          "body": "他人の見える成功は、その人の物語の一部に過ぎません。自分の舞台裏と他人のハイライトを比べるのは不公平です。",
+          "action": "他人のゴールではなく、自分の出発点と今日を比べる。"
+        },
+        "night": {
+          "title": "あなたの時間軸はあなたのもの",
+          "body": "他人の進歩を自分の人生の評価に使わずに、相手を祝うことはできます。",
+          "action": "自分にとって大切な小さな節目を一つ挙げる。"
+        }
+      }
+    },
+    {
+      "id": "connection",
+      "en": {
+        "morning": {
+          "title": "Reach out, even a little",
+          "body": "You do not have to solve everything alone. Bringing a trusted person into your day can make a heavy situation feel more manageable.",
+          "action": "Send a simple check-in to someone you trust or make time for a conversation."
+        },
+        "night": {
+          "title": "You deserve care, too",
+          "body": "If you spent today meeting other people's needs, remember your feelings also deserve attention.",
+          "action": "Think of one person you can ask for support, and one way to care for yourself."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "একটু হলেও যোগাযোগ করুন",
+          "body": "সবকিছু একা সমাধান করার দরকার নেই। বিশ্বাসযোগ্য কারও সঙ্গে কথা বললে ভারী পরিস্থিতি সামলানো সহজ হতে পারে।",
+          "action": "বিশ্বস্ত কাউকে খোঁজ নিন বা কথা বলার সময় রাখুন।"
+        },
+        "night": {
+          "title": "আপনিও যত্ন পাওয়ার যোগ্য",
+          "body": "আজ অন্যের প্রয়োজন মেটালে মনে রাখুন নিজের অনুভূতিও মনোযোগ পাওয়ার যোগ্য।",
+          "action": "সহায়তা চাইতে পারেন এমন একজন এবং নিজের যত্নের একটি উপায় ভাবুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "少しだけでもつながろう",
+          "body": "すべてを一人で解決する必要はありません。信頼できる人に話すと重い状況が少し扱いやすくなることがあります。",
+          "action": "信頼できる人に短い連絡をするか、話す時間をつくる。"
+        },
+        "night": {
+          "title": "あなたも大切にされるべき",
+          "body": "今日、他の人のために力を使ったなら、自分の気持ちも大切にしていいことを思い出しましょう。",
+          "action": "頼れる人を一人、自分を労る方法を一つ考える。"
+        }
+      }
+    },
+    {
+      "id": "change",
+      "en": {
+        "morning": {
+          "title": "Growth comes from trying differently",
+          "body": "Repeating the same approach is familiar, but a small experiment may show you a better way. Curiosity is more useful than fear of being wrong.",
+          "action": "Try one small new approach to an ordinary task."
+        },
+        "night": {
+          "title": "What surprised you today?",
+          "body": "Learning happens in ordinary moments, including the ones that did not go to plan.",
+          "action": "Write down one thing you learned and how you might use it tomorrow."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "ভিন্নভাবে চেষ্টা করলে বিকাশ হয়",
+          "body": "একই পদ্ধতি পরিচিত, কিন্তু ছোট একটি পরীক্ষা ভালো পথ দেখাতে পারে। ভুলের ভয় থেকে কৌতূহল বেশি কাজে আসে।",
+          "action": "সাধারণ একটি কাজে ছোট একটি নতুন পদ্ধতি চেষ্টা করুন।"
+        },
+        "night": {
+          "title": "আজ কী আপনাকে অবাক করেছে?",
+          "body": "সাধারণ মুহূর্তেও শেখা হয়, এমনকি পরিকল্পনা মতো না চললেও।",
+          "action": "আজ একটি শিক্ষা এবং কাল কীভাবে কাজে লাগাবেন লিখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "やり方を変えて成長する",
+          "body": "同じ方法は慣れていますが、小さな実験がより良い道を見せてくれることも。間違いへの恐れより好奇心を持ちましょう。",
+          "action": "日常の作業で小さな新しい方法を試す。"
+        },
+        "night": {
+          "title": "今日、何に驚いた？",
+          "body": "予定通りでなかった場面を含め、日常の中に学びがあります。",
+          "action": "学んだことを一つ書き、明日どう生かすか考える。"
+        }
+      }
+    },
+    {
+      "id": "patience",
+      "en": {
+        "morning": {
+          "title": "Consistency can be quiet",
+          "body": "Progress does not always look dramatic. A routine you can return to after an imperfect day is more valuable than an impossible standard.",
+          "action": "Pick a tiny version of a habit you can repeat even on a busy day."
+        },
+        "night": {
+          "title": "A missed day is not a broken journey",
+          "body": "You are allowed to restart tomorrow without punishment. The purpose of a habit is to help you, not control you.",
+          "action": "Choose the easiest version of tomorrow's habit."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "ধারাবাহিকতা নিঃশব্দও হতে পারে",
+          "body": "অগ্রগতি সবসময় নাটকীয় হয় না। অসম্পূর্ণ দিনের পর ফিরে আসা যায় এমন অভ্যাস অসম্ভব মানদণ্ডের চেয়ে মূল্যবান।",
+          "action": "ব্যস্ত দিনেও করা যায় এমন ছোট একটি অভ্যাস বেছে নিন।"
+        },
+        "night": {
+          "title": "একদিন বাদ পড়া মানে যাত্রা শেষ নয়",
+          "body": "নিজেকে শাস্তি না দিয়েই আগামীকাল আবার শুরু করতে পারেন। অভ্যাসের উদ্দেশ্য আপনাকে সাহায্য করা, নিয়ন্ত্রণ করা নয়।",
+          "action": "আগামীকালের অভ্যাসের সবচেয়ে সহজ সংস্করণটি বেছে নিন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "継続は静かでもいい",
+          "body": "進歩はいつも劇的ではありません。不完全な日の後にも戻れる習慣は、無理な基準より価値があります。",
+          "action": "忙しい日でも繰り返せる、ごく小さな習慣を選ぶ。"
+        },
+        "night": {
+          "title": "一日休んでも旅は終わらない",
+          "body": "罰を与えず明日からまた始めていいのです。習慣はあなたを助けるためにあります。",
+          "action": "明日の習慣を一番簡単な形にする。"
+        }
+      }
+    },
+    {
+      "id": "boundary",
+      "en": {
+        "morning": {
+          "title": "Protect space for what matters",
+          "body": "Saying yes to everything can leave no room for your own priorities. A respectful boundary is a form of responsibility.",
+          "action": "Identify one thing you can postpone, decline or ask for help with."
+        },
+        "night": {
+          "title": "Let unfinished things wait",
+          "body": "You did not have unlimited time or energy today. Choose what genuinely needs attention tomorrow instead of carrying every task into the night.",
+          "action": "Make a short tomorrow list, then close it."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "গুরুত্বপূর্ণ বিষয়ের জন্য জায়গা রাখুন",
+          "body": "সবকিছুতে হ্যাঁ বললে নিজের অগ্রাধিকারের জায়গা থাকে না। সম্মানজনক সীমা নির্ধারণও দায়িত্বের অংশ।",
+          "action": "একটি কাজ পিছিয়ে দিতে, না বলতে বা সাহায্য চাইতে পারেন কি না ভাবুন।"
+        },
+        "night": {
+          "title": "অসমাপ্ত কাজ অপেক্ষা করতে পারে",
+          "body": "আজ আপনার সময় ও শক্তি সীমাহীন ছিল না। সব কাজ রাতে টেনে না নিয়ে কাল সত্যিই জরুরি বিষয় বেছে নিন।",
+          "action": "কালকের ছোট তালিকা বানিয়ে বন্ধ করুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "大切なものの余白を守る",
+          "body": "すべてにイエスと言うと自分の優先事項の余地がなくなります。丁寧な境界線も責任ある選択です。",
+          "action": "延期できること、断れること、助けを求められることを一つ選ぶ。"
+        },
+        "night": {
+          "title": "終わらなかったことは待たせていい",
+          "body": "今日の時間もエネルギーも無限ではありません。すべてを夜に持ち込まず、明日本当に必要なことを選びましょう。",
+          "action": "明日の短いリストを作り、閉じる。"
+        }
+      }
+    },
+    {
+      "id": "gratitude",
+      "en": {
+        "morning": {
+          "title": "Pay attention to what is already here",
+          "body": "Ambition and appreciation can coexist. You can want a better future without overlooking the good things available today.",
+          "action": "Pause and notice one small thing you are glad to have."
+        },
+        "night": {
+          "title": "Make room for a good memory",
+          "body": "Difficult days can contain moments worth keeping. You don't need to pretend the hard parts didn't happen.",
+          "action": "Record one moment of comfort, joy or kindness from today."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "এখন যা আছে তার দিকে মন দিন",
+          "body": "উচ্চাকাঙ্ক্ষা ও কৃতজ্ঞতা পাশাপাশি থাকতে পারে। ভালো ভবিষ্যৎ চাইতে গিয়ে আজকের ভালো বিষয় ভুলতে হবে না।",
+          "action": "একটু থেমে এমন একটি ছোট বিষয় লক্ষ্য করুন যা পেয়ে খুশি।"
+        },
+        "night": {
+          "title": "ভালো স্মৃতির জন্য জায়গা রাখুন",
+          "body": "কঠিন দিনেও মনে রাখার মতো মুহূর্ত থাকতে পারে। কঠিন অংশ অস্বীকার করার দরকার নেই।",
+          "action": "আজকের স্বস্তি, আনন্দ বা সদয় আচরণের একটি মুহূর্ত লিখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "今あるものにも目を向ける",
+          "body": "向上心と感謝は両立します。より良い未来を望みながら、今日の良いことにも気づけます。",
+          "action": "少し立ち止まり、あって嬉しい小さなものを一つ見つける。"
+        },
+        "night": {
+          "title": "良い記憶のための余白",
+          "body": "難しい日にも残したい瞬間があるかもしれません。つらかった部分をなかったことにする必要はありません。",
+          "action": "今日の安心、喜び、優しさの瞬間を一つ記録する。"
+        }
+      }
+    },
+    {
+      "id": "hope",
+      "en": {
+        "morning": {
+          "title": "You can choose the next chapter",
+          "body": "Your past choices shaped where you are, but they do not have to decide every choice ahead. A new direction begins with something you do today.",
+          "action": "Write one direction you want to grow toward, then take one concrete step."
+        },
+        "night": {
+          "title": "Tomorrow is another opportunity",
+          "body": "You cannot rewrite today, but you can respond to what it taught you. Let tomorrow begin with intention, not regret.",
+          "action": "Write a kind, specific intention for the morning."
+        }
+      },
+      "bn": {
+        "morning": {
+          "title": "পরের অধ্যায় আপনি বেছে নিতে পারেন",
+          "body": "আগের সিদ্ধান্ত আজকের অবস্থান তৈরি করেছে, কিন্তু সামনের সব সিদ্ধান্ত নির্ধারণ করতে হবে না। নতুন দিক আজকের একটি কাজ থেকে শুরু হয়।",
+          "action": "যেদিকে এগোতে চান লিখুন, তারপর একটি বাস্তব পদক্ষেপ নিন।"
+        },
+        "night": {
+          "title": "আগামীকাল আরেকটি সুযোগ",
+          "body": "আজকে বদলাতে পারবেন না, কিন্তু এর শিক্ষা অনুযায়ী সাড়া দিতে পারেন। আগামীকাল আফসোস নয়, উদ্দেশ্য নিয়ে শুরু হোক।",
+          "action": "সকালের জন্য একটি সদয় ও নির্দিষ্ট উদ্দেশ্য লিখুন।"
+        }
+      },
+      "ja": {
+        "morning": {
+          "title": "次の章は選べる",
+          "body": "過去の選択が今を形づくりましたが、未来のすべてを決める必要はありません。新しい方向は今日の一歩から始まります。",
+          "action": "成長したい方向を一つ書き、具体的な一歩を踏み出す。"
+        },
+        "night": {
+          "title": "明日はもう一つの機会",
+          "body": "今日を書き直すことはできなくても、その学びに応えることはできます。明日を後悔ではなく意図から始めましょう。",
+          "action": "朝のために優しく具体的な意図を一つ書く。"
+        }
+      }
+    }
+  ]
+}

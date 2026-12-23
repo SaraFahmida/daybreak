@@ -1,0 +1,14 @@
+{
+  "name": "daybreak-journal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A private-by-design, multilingual journal and daily motivation web app",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "npm run build && node source/test_worker.mjs && node source/test_ui.mjs",
+    "preview": "python3 -m http.server 8000 --directory web"
+  },
+  "engines": { "node": ">=24" },
+  "devDependencies": { "jsdom": "31.0.1" }
+}

@@ -1,0 +1,11 @@
+/dist/
+node_modules/
+__pycache__/
+.env*
+*.log
+
+.openai/
+*.sqlite*
+*.db
+*.pem
+*.key
